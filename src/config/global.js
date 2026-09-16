@@ -130,7 +130,8 @@ export default {
       referencia:
         'FAO, MADR, ADR & Unión Europea en Colombia. (2024). Guía de transición a la agroecología para extensionistas y promotores rurales en Colombia. Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO).  ',
       tipo: 'Manual',
-      link: 'https://www.fao.org/agroecology/database/detail/es/c/1711004/',
+      link:
+        'https://tapipedia.org/es/content/gu%C3%ADa-de-transici%C3%B3n-la-para-extensionistas-y-promotores-rurales-en-colombia',
     },
     {
       tema: 'Indicadores productivos IPPTA',
@@ -213,7 +214,6 @@ export default {
     {
       referencia:
         'Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO), Ministerio de Agricultura y Desarrollo Rural (MADR), Agencia de Desarrollo Rural (ADR) y Unión Europea en Colombia. (2023). Guía de transición a la agroecología para extensionistas y promotores rurales en Colombia. FAO. ',
-      link: 'https://www.fao.org/agroecology/database/detail/es/c/1711004/',
     },
     {
       referencia:
